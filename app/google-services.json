@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413479389615",
+    "project_id": "kutira-kushala-sanjana",
+    "storage_bucket": "kutira-kushala-sanjana.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413479389615:android:c6e450612a7f59dbfbc75a",
+        "android_client_info": {
+          "package_name": "com.example.kutirakushala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVQVqWbq4sIAlbV_Ktuebzg--X5gIZl1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
